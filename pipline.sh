@@ -1,0 +1,3 @@
+python answer.py --model gpt4o1120-Eval && python answer.py --model gpt-5-chat-shortco-2025-08-07-Bing && python answer.py --model o3Mini-Eval && python judge.py --model gpt4o1120-Eval && python judge.py --model gpt-5-chat-shortco-2025-08-07-Bing && python judge.py --model o3Mini-Eval && python calculate.py --model gpt4o1120-Eval && python calculate.py --model gpt-5-chat-shortco-2025-08-07-Bing && python calculate.py --model o3Mini-Eval
+
+## 开源模型，需要使用answer_gpu.py生成answer
